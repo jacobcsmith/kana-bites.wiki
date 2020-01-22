@@ -1,1 +1,1 @@
-Welcome to the kana-bites wiki!
+Welcome to the kana-bites wiki!!
